@@ -13,6 +13,6 @@ Welcome to the official documentation source for the PawMate App, a robust MERN 
 08. [Code Style and Guidelines](https://github.com/JinkyXiang/project-group-whimsical-wallabies/wiki/08.-Code-Style-and-Guidelines): Coding standards and practices to follow.
 09. [Testing](https://github.com/JinkyXiang/project-group-whimsical-wallabies/wiki/09.-Testing): Testing strategies and frameworks used.
 10. [Deployment](https://github.com/JinkyXiang/project-group-whimsical-wallabies/wiki/10.-Deployment): Guidelines for deploying the application.
-11. [Contribution Guidelines](): Information on how to contribute to the project.
+11. [Contribution Guidelines](https://github.com/JinkyXiang/project-group-whimsical-wallabies/wiki/11.-Contribution-Guidlines): Information on how to contribute to the project.
 12. [Credits and Acknowledgements](): Recognition of those who have contributed to the project.
 13. [Project Management](): Oversight of the project, including meeting minutes and decision-making.
