@@ -4,7 +4,7 @@ Welcome to the official documentation source for the PawMate App, a robust MERN 
 
 ## Quick Links
 01. [Introduction](https://github.com/JinkyXiang/project-group-whimsical-wallabies/wiki/01.-Introduction): Overview of the project and its objectives.
-02. [Getting Started](): Steps to get up and running with the application.
+02. [Getting Started](https://github.com/JinkyXiang/project-group-whimsical-wallabies/wiki/02.-Getting-Started): Steps to get up and running with the application.
 03. [System Requirements](): Hardware and software needed to use and develop the app.
 04. [Installation Guide](): Detailed instructions for setting up the application.
 05. [Feature Documentation](): In-depth coverage of the application's features.
