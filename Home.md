@@ -8,7 +8,7 @@ Welcome to the official documentation source for the PawMate App, a robust MERN 
 03. [System Requirements](https://github.com/JinkyXiang/project-group-whimsical-wallabies/wiki/03.-System-Requirements): Hardware and software needed to use and develop the app.
 04. [Installation Guide](https://github.com/JinkyXiang/project-group-whimsical-wallabies/wiki/04.-Installation-Guide): Detailed instructions for setting up the application.
 05. [Feature Documentation](https://github.com/JinkyXiang/project-group-whimsical-wallabies/wiki/05.-Feature-Documentation): In-depth coverage of the application's features.
-06. [User Manual](): Instructions for end-users on how to use the application.
+06. [User Manual](https://github.com/JinkyXiang/project-group-whimsical-wallabies/wiki/06.-User-Manual): Instructions for end-users on how to use the application.
 07. [API Documentation](): Information on the application's APIs and how to use them.
 08. [Code Style and Guidelines](): Coding standards and practices to follow.
 09. [Testing](): Testing strategies and frameworks used.
