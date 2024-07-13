@@ -11,7 +11,7 @@ Welcome to the official documentation source for the PawMate App, a robust MERN 
 06. [User Manual](https://github.com/JinkyXiang/project-group-whimsical-wallabies/wiki/06.-User-Manual): Instructions for end-users on how to use the application.
 07. [API Documentation](https://github.com/JinkyXiang/project-group-whimsical-wallabies/wiki/07.-API-Documentation): Information on the application's APIs and how to use them.
 08. [Code Style and Guidelines](https://github.com/JinkyXiang/project-group-whimsical-wallabies/wiki/08.-Code-Style-and-Guidelines): Coding standards and practices to follow.
-09. [Testing](): Testing strategies and frameworks used.
+09. [Testing](https://github.com/JinkyXiang/project-group-whimsical-wallabies/wiki/09.-Testing): Testing strategies and frameworks used.
 10. [Deployment](): Guidelines for deploying the application.
 11. [Contribution Guidelines](): Information on how to contribute to the project.
 12. [Credits and Acknowledgements](): Recognition of those who have contributed to the project.
